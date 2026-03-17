@@ -1,0 +1,15 @@
+{
+  "name": "pixelnode",
+  "version": "1.0.0",
+  "description": "Distributed Image Processing System",
+  "main": "producer.js",
+  "scripts": {
+    "start:producer": "node producer.js",
+    "start:worker": "node worker.js"
+  },
+  "dependencies": {
+    "bull": "^4.16.5",
+    "express": "^4.21.0",
+    "ioredis": "^5.4.1"
+  }
+}
